@@ -1,0 +1,11 @@
+C:\Users\TUF\Downloads\Customer Invoices Form\bin\Debug\Customer Invoices Form.exe.config
+C:\Users\TUF\Downloads\Customer Invoices Form\bin\Debug\Customer Invoices Form.exe
+C:\Users\TUF\Downloads\Customer Invoices Form\bin\Debug\Customer Invoices Form.pdb
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.csproj.AssemblyReference.cache
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer_Invoices_Form.Form1.resources
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer_Invoices_Form.Properties.Resources.resources
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.csproj.GenerateResource.cache
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.csproj.CoreCompileInputs.cache
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.exe
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.pdb
+C:\Users\TUF\Downloads\Customer Invoices Form\obj\Debug\Customer Invoices Form.exe.config

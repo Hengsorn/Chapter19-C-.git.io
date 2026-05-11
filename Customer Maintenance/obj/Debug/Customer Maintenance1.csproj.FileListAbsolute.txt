@@ -1,0 +1,19 @@
+C:\Users\TUF\Downloads\Customer Maintenance1\bin\Debug\Customer Maintenance1.exe.config
+C:\Users\TUF\Downloads\Customer Maintenance1\bin\Debug\Customer Maintenance1.exe
+C:\Users\TUF\Downloads\Customer Maintenance1\bin\Debug\Customer Maintenance1.pdb
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.csproj.AssemblyReference.cache
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer_Maintenance1.Form1.resources
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer_Maintenance1.Properties.Resources.resources
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.csproj.GenerateResource.cache
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.csproj.CoreCompileInputs.cache
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.exe
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.pdb
+C:\Users\TUF\Downloads\Customer Maintenance1\obj\Debug\Customer Maintenance1.exe.config
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.csproj.AssemblyReference.cache
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.exe.config
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer_Maintenance.Form1.resources
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer_Maintenance1.Properties.Resources.resources
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.csproj.GenerateResource.cache
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.csproj.CoreCompileInputs.cache
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.exe
+C:\Users\TUF\Downloads\Chapter19-Copy\Customer Maintenance\obj\Debug\Customer Maintenance1.pdb

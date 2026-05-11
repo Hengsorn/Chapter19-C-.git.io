@@ -1,0 +1,144 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\mmabooksdataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:mmabooksdataset.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\mmabooksdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:mmabooksdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\mmabooksdataset.xss||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:mmabooksdataset.xss||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|c:\\users\\tuf\\downloads\\customer invoices form\\mmabooksdataset.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A7753AB1-CFAD-4C3F-8279-90E5F22BA188}|Customer Invoices Form.csproj|solutionrelative:mmabooksdataset.xsc||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T16:36:07.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.resx",
+              "RelativeDocumentMoniker": "Form1.resx",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.resx",
+              "RelativeToolTip": "Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-05-07T16:35:59.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MMABooksDataSet.xss",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xss",
+              "RelativeDocumentMoniker": "MMABooksDataSet.xss",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xss",
+              "RelativeToolTip": "MMABooksDataSet.xss",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAANwSURBVDhPhZRPSytnFMafyUwqDQnEqMSKmXpjx7RIQhO4WhRisd1F10VcGcldtCIY0H4BQbsRP4Gu3DQKVtzUTcCQYFSqjVjQufHepBFM7sTgzCRjJzOZLoppJqn2B\u002B/iPec5z3l5/wH/w\u002BTkJF0ul78vl8sxURRLoijWmsZ7URQ3Y7FYAJqmEc0GjYRCodHZ2dnvLBbLRDqd7jg\u002BPv64UChQjRq32/2X2\u002B0Wurq63nIc9/OzhqFQ6KOpqakfent7566url91dXYhn89DLIs6XbfdDoIgoKhKZXR09FrXrZFAIGD0eDy92Wz2VaFQgM/rg8vlapYBAP64vETmbdYE4EtDc/KJXC5XK5VKtWpVQbHIIZ8voFQqged53eA4Dh\u002B4D\u002BB5HgDw7AoXFxclnuerQ0NDiEajYK9ZuFyfw9pu1enev3uHdDpdj\u002Bv2cHx8/NtwOPzj09zpdPZbrda\u002BVCqFjY0NqKoKijI2lkCSKpAkCU6nE2tra/oVdnd3f\u002BLz\u002Bb7Z39\u002BHoijIZrOgaRoejwe1Wg339/eN8v\u002BkZQ8FQcDu7i4ikQgikQgSiUSz5EVaDA0GA2w2GyiKgslkgtlsbpa8SIuh3W7HysoKBgYGEAgEEAwGmyUvQgHA8vLyT/39/Z85HA6aJEnYbDYYjUaYTCZYLBbIsoz5\u002BXnIsoxEIoFoNKozIUkSRuM/h0UBgN/v/5ogiNcsy4JlWQBAPp9HKpWCpmn1wpGREdA0XZ8DQHt7O2iahtfrLQO4JADg8PAweXJy8joej7cUAEC1WgXLslhaWoIsyzg4OKjnenp6HgcHB\u002B9pmr7KZDIRymw2WwwGgwEAvF4vwuEwAKBSqVRIkiTb2traisViPT42Nga/369omiZJkqTVarUcgMPz8/NfJiYmfqVisVjS4XB8mkwm610BYGFhYW54ePirYDD4RpcAoGnabw8PD3MzMzPlTCYjA6g8Pj7yAEC5XK4vtra2tLOzM6iqis3NTUxPTyOXy/3JMMwAy7LY3t6GIAjY29uDoijo6OgQV1dXfz86OqoKgqBrZgCA09NT3N7e4u7uDslkEqqq1gUcxyEej0OWZVxcXODm5gaFQkHb2dlpMcOTocPhAMMwYBgGfX19IIh/n7jZbK7nGIZBZ2dnY30LFACEw\u002BFnP1qPx0Osr6/rYs33sJG/AYSnjqm2fnOXAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-05-07T16:35:55.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MMABooksDataSet.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.Designer.cs",
+              "RelativeDocumentMoniker": "MMABooksDataSet.Designer.cs",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.Designer.cs",
+              "RelativeToolTip": "MMABooksDataSet.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T16:35:54.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-07T16:14:13.662Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MMABooksDataSet.xsc",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xsc",
+              "RelativeDocumentMoniker": "MMABooksDataSet.xsc",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xsc",
+              "RelativeToolTip": "MMABooksDataSet.xsc",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001612|",
+              "WhenOpened": "2026-05-07T16:35:53.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MMABooksDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xsd",
+              "RelativeDocumentMoniker": "MMABooksDataSet.xsd",
+              "ToolTip": "C:\\Users\\TUF\\Downloads\\Customer Invoices Form\\MMABooksDataSet.xsd",
+              "RelativeToolTip": "MMABooksDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-05-07T16:24:18.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
